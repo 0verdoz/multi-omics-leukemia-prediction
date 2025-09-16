@@ -1,1 +1,1 @@
-# multi-omics-leukemia-prediction
+# Mutli-omics-integration-for-Leukemia-Prediction
